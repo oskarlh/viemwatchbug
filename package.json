@@ -1,0 +1,13 @@
+{
+  "name": "viem-watch-bug",
+  "version": "1.0.0",
+  "author": "Oskar Larsson Högfeldt <oskar@oskar.pm>",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index"
+  },
+  "dependencies": {
+    "viem": "^2.37.6"
+  }
+}
